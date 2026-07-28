@@ -1,0 +1,7 @@
+packages:
+  - .
+
+onlyBuiltDependencies: []
+
+overrides:
+  "@lightning-js/lightning": "link:../lightning"
